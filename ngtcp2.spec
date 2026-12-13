@@ -41,7 +41,7 @@ Próba implementacji protokołu QUIC (RFC 9000).
 Summary:	Header files for ngtcp2 library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki ngtcp2
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
 
 %description devel
 Header files for ngtcp2 library.
@@ -53,7 +53,7 @@ Pliki nagłówkowe biblioteki ngtcp2.
 Summary:	Static ngtcp2 library
 Summary(pl.UTF-8):	Statyczna biblioteka ngtcp2
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static ngtcp2 library.
@@ -65,8 +65,8 @@ Statyczna biblioteka ngtcp2.
 Summary:	gnutls crypto library for ngtcp2
 Summary(pl.UTF-8):	Biblioteka kryptografii gnutls dla ngtcp2
 Group:		Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	gnutls-libs >= 3.7.3
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	gnutls-libs%{?_isa} >= 3.7.3
 
 %description crypto-gnutls
 gnutls crypto library for ngtcp2.
@@ -78,9 +78,9 @@ Biblioteka kryptografii gnutls dla ngtcp2.
 Summary:	Header files for gnutls crypto library for ngtcp2
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki kryptografii gnutls dla ngtcp2
 Group:		Development/Libraries
-Requires:	%{name}-crypto-gnutls = %{version}-%{release}
-Requires:	%{name}-devel = %{version}-%{release}
-Requires:	gnutls-devel >= 3.7.3
+Requires:	%{name}-crypto-gnutls%{?_isa} = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
+Requires:	gnutls-devel%{?_isa} >= 3.7.3
 
 %description crypto-gnutls-devel
 Header files for gnutls crypto library for ngtcp2.
@@ -92,7 +92,7 @@ Pliki nagłówkowe biblioteki kryptografii gnutls dla ngtcp2.
 Summary:	Static gnutls crypto library for ngtcp2
 Summary(pl.UTF-8):	Statyczna biblioteka kryptografii gnutls dla ngtcp2
 Group:		Development/Libraries
-Requires:	%{name}-crypto-gnutls-devel = %{version}-%{release}
+Requires:	%{name}-crypto-gnutls-devel%{?_isa} = %{version}-%{release}
 
 %description crypto-gnutls-static
 Static gnutls crypto library for ngtcp2.
@@ -104,8 +104,8 @@ Statyczna biblioteka kryptografii gnutls dla ngtcp2.
 Summary:	openssl crypto library for ngtcp2
 Summary(pl.UTF-8):	Biblioteka kryptografii openssl dla ngtcp2
 Group:		Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	openssl >= 3.5.0
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	openssl%{?_isa} >= 3.5.0
 
 %description crypto-openssl
 openssl crypto library for ngtcp2.
@@ -117,9 +117,9 @@ Biblioteka kryptografii openssl dla ngtcp2.
 Summary:	Header files for openssl crypto library for ngtcp2
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki kryptografii openssl dla ngtcp2
 Group:		Development/Libraries
-Requires:	%{name}-crypto-openssl = %{version}-%{release}
-Requires:	%{name}-devel = %{version}-%{release}
-Requires:	openssl-devel >= 3.5.0
+Requires:	%{name}-crypto-openssl%{?_isa} = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
+Requires:	openssl-devel%{?_isa} >= 3.5.0
 
 %description crypto-openssl-devel
 Header files for openssl crypto library for ngtcp2.
@@ -131,7 +131,7 @@ Pliki nagłówkowe biblioteki kryptografii openssl dla ngtcp2.
 Summary:	Static openssl crypto library for ngtcp2
 Summary(pl.UTF-8):	Statyczna biblioteka kryptografii openssl dla ngtcp2
 Group:		Development/Libraries
-Requires:	%{name}-crypto-openssl-devel = %{version}-%{release}
+Requires:	%{name}-crypto-openssl-devel%{?_isa} = %{version}-%{release}
 
 %description crypto-openssl-static
 Static openssl crypto library for ngtcp2.
@@ -143,8 +143,8 @@ Statyczna biblioteka kryptografii openssl dla ngtcp2.
 Summary:	wolfSSL crypto library for ngtcp2
 Summary(pl.UTF-8):	Biblioteka kryptografii wolfSSL dla ngtcp2
 Group:		Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	wolfssl >= 5.5.0
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	wolfssl%{?_isa} >= 5.5.0
 
 %description crypto-wolfssl
 wolfSSL crypto library for ngtcp2.
@@ -156,9 +156,9 @@ Biblioteka kryptografii wolfSSL dla ngtcp2.
 Summary:	Header files for wolfSSL crypto library for ngtcp2
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki kryptografii wolfSSL dla ngtcp2
 Group:		Development/Libraries
-Requires:	%{name}-crypto-wolfssl = %{version}-%{release}
-Requires:	%{name}-devel = %{version}-%{release}
-Requires:	wolfssl-devel >= 5.5.0
+Requires:	%{name}-crypto-wolfssl%{?_isa} = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
+Requires:	wolfssl-devel%{?_isa} >= 5.5.0
 
 %description crypto-wolfssl-devel
 Header files for wolfSSL crypto library for ngtcp2.
@@ -170,7 +170,7 @@ Pliki nagłówkowe biblioteki kryptografii wolfSSL dla ngtcp2.
 Summary:	Static wolfSSL crypto library for ngtcp2
 Summary(pl.UTF-8):	Statyczna biblioteka kryptografii wolfSSL dla ngtcp2
 Group:		Development/Libraries
-Requires:	%{name}-crypto-wolfssl-devel = %{version}-%{release}
+Requires:	%{name}-crypto-wolfssl-devel%{?_isa} = %{version}-%{release}
 
 %description crypto-wolfssl-static
 Static wolfSSL crypto library for ngtcp2.
